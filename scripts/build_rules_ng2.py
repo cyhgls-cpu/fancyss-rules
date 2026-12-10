@@ -257,7 +257,7 @@ def build(seed, legacy, output, source_provenance):
                       date=previous["date"] if same else datetime.fromtimestamp(now, timezone(timedelta(hours=8))).strftime("%Y-%m-%d"))
         for name, data in (("assets.json", assets), ("presets.json", presets), ("rule_counts.json", counts),
                            ("build.json", {"remote_sources": source_provenance,
-                                           "legacy_manifest_sha256": hashlib.sha256((legacy / "rules.json.js").read_bytes()).hexdigest()})):
+                                           "legacy_manifest_canonical_sha256": hashlib.sha256(json.dumps(manifest, sort_keys=True, separators=(",", ":")).encode()).hexdigest()})):
             write_json(stage / "meta" / name, data)
         backup = Path(temp) / "previous"
         if output.exists():

@@ -142,5 +142,5 @@
       "sha256": "fa60e3f80e1487e38c04c92973102ff481c961e620b9bb11fb8585451f5ff2db"
     }
   },
-  "legacy_manifest_sha256": "8643e81613201fdb53dc9b141febe4d4aee8e04462717fbf58b6304eb8dc4e2b"
+  "legacy_manifest_canonical_sha256": "e1d9b255efe5c6b9da85cfd38a9be5d567253a6525cf5ad7c7db14b0fa0e26ba"
 }

@@ -71,6 +71,7 @@ class RulesTest(unittest.TestCase):
         self.assertEqual(int(manifest["chnroute"]["count_ip"]),total)
         self.assertNotIn("[autoproxy",__import__("gzip").decompress((root/"gfwlist.gz").read_bytes()).decode().lower())
         provenance=json.loads((ROOT/"rules_ng2/meta/build.json").read_text(encoding="utf8"))
+        self.assertEqual(provenance["legacy_manifest_canonical_sha256"],hashlib.sha256(json.dumps(manifest,sort_keys=True,separators=(",", ":")).encode()).hexdigest())
         self.assertGreater(len(provenance["remote_sources"]),40)
         self.assertFalse(any("hq450/fancyss" in url for url in provenance["remote_sources"]))
         for value in provenance["remote_sources"].values():
