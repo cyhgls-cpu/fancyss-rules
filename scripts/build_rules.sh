@@ -24,13 +24,15 @@
 # 由 GitHub Actions 或本地 crontab 调用：
 #   bash build_rules.sh <输出目录>
 
-set -u
+set -euo pipefail
 
-OUT_DIR="${1:-rules_ng}"
+PUBLISH_DIR="${1:-rules_ng}"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
+OUT_DIR="$WORK/rules_ng"
 mkdir -p "$OUT_DIR"
+if [ -d "$PUBLISH_DIR" ]; then cp -a "$PUBLISH_DIR/." "$OUT_DIR/"; fi
 
 # ---------- 工具函数 ----------
 log() { echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*"; }
@@ -45,7 +47,7 @@ extract_domain_from_conf() {
 # 标准化域名文件：去空行、去注释、小写、排序、去重
 normalize_domains() {
     grep -vE '^\s*(#|!|$)' | tr '[:upper:]' '[:lower:]' | \
-        sed -E 's/[[:space:]]+//g' | sort -u
+        sed -E 's/[[:space:]]+//g' | grep -E '^[a-z0-9._-]+$' | sort -u
 }
 
 # 下载，失败返回非0
@@ -204,23 +206,33 @@ gen_rules_json() {
             .chnroute6.source="apnic"' "$json" > "$json.tmp" && mv "$json.tmp" "$json"
     fi
 
+    python3 - "$json" "$OUT_DIR/chnroute.txt" <<'PY'
+import ipaddress, json, pathlib, sys
+path = pathlib.Path(sys.argv[1])
+data = json.loads(path.read_text())
+data["chnroute"]["count_ip"] = str(sum(ipaddress.ip_network(line.strip()).num_addresses
+    for line in pathlib.Path(sys.argv[2]).read_text().splitlines() if line.strip()))
+path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+PY
     cp "$json" "$OUT_DIR/rules.json.js"
     log "rules.json.js 生成完毕"
 }
 
 # ---------- 主流程 ----------
 main() {
-    build_gfwlist     || log "gfwlist 构建失败（跳过）"
-    build_chnlist     || log "chnlist 构建失败（跳过）"
-    build_chnroute    || log "chnroute 构建失败（跳过）"
-    build_chnroute6   || log "chnroute6 构建失败（跳过）"
-    build_apple_china || log "apple_china 构建失败（跳过）"
-    build_google_china|| log "google_china 构建失败（跳过）"
-    build_cdn_test    || log "cdn_test 构建失败（跳过）"
-    build_adslist    || log "adslist 构建失败（跳过）"
+    build_gfwlist
+    build_chnlist
+    build_chnroute
+    build_chnroute6
+    build_apple_china
+    build_google_china
+    build_cdn_test
+    build_adslist
     gen_rules_json
 
-    log "全部完成。输出目录：$OUT_DIR"
+    mkdir -p "$PUBLISH_DIR"
+    cp -a "$OUT_DIR/." "$PUBLISH_DIR/"
+    log "全部完成。输出目录：$PUBLISH_DIR"
 }
 
 main

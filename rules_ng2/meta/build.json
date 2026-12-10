@@ -1,0 +1,146 @@
+{
+  "remote_sources": {
+    "https://raw.githubusercontent.com/666OS/rules/geo/ip/cloudflare.txt": {
+      "sha256": "34394f88fa1ce8ffffbc486508d72fa6f220b1bdc3dcd9e8f83d6f4b01eb3a29"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/ip/netflix.txt": {
+      "sha256": "21b6ddeeac461f72bd0097e203d82916b38da6b53dce0cc768d7e4386a8baad0"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/ip/private.txt": {
+      "sha256": "3105f74241f0c3fc4e0d3a67ffc33a018a3eb7913725a7219576603b79935c3c"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/ip/telegram.txt": {
+      "sha256": "b0a0a5a4280f2c713a26bf1763317be5aefeda02e4e78dab7c2efbda02663181"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/ip/twitter.txt": {
+      "sha256": "13a7b4a699cc3f054eab729038298fefd832c2659cadba58aba16d48e6e4b184"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/apple.txt": {
+      "sha256": "3d310be730ec0effe18f756f0d7c85a7897b3e70cf86f90b269e95de7661376f"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/bybit.txt": {
+      "sha256": "8a5a2c4254d32c41c6abb4086f4b387d6eab75ee5403955a76de0091142e8a84"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/category-cryptocurrency.txt": {
+      "sha256": "fa12c79cb7134765ed4e89431755a02c6f09f8ac5b6592b3a909bc5372df33a5"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/category-public-tracker.txt": {
+      "sha256": "38c721f26c11dbcbaa536908de97711d0c5e830c4f3dfa00ffceb903ca0d7e68"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/category-social-media-%21cn.txt": {
+      "sha256": "e79de1ee8ccfbacdad9cddd6d685fa0d28045ccffdf6691c7ffed89592897799"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/cloudflare.txt": {
+      "sha256": "f0b3b2c6dcbcd3f6e52fb8c3fc955dfe189cada562567f019b1e1d5d35b76aba"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/connectivity-check.txt": {
+      "sha256": "4e4829daacf2623145685dda02cbb45b540d518c9f80e41cf34589e8fa466dec"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/github.txt": {
+      "sha256": "df4830f1c82e3e5bfef499d48a9540e948bdb83235f1c3fd311780691bfd7fc0"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/google.txt": {
+      "sha256": "b3218bc2b50195d1ec138548ba2b25c7026ad4046fbe4448ae7cfe2186d12ac4"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/microsoft.txt": {
+      "sha256": "021ceb847f5f0c45891c948fcd9a6cc25dcdb83bcc851273bedef88d005c1949"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/openai.txt": {
+      "sha256": "1f944033cac7bd5893c272d31adad0fe2c4c79aeabe977b825c266a83bb94535"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/private.txt": {
+      "sha256": "5993d78fb6822dd409b3429164adffccc36b04cd3b3773ddd85544d0a2759f26"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/telegram.txt": {
+      "sha256": "2448b2699519cd258b10232fcacd01e89b7db04c8ce7fc860a4962518370a329"
+    },
+    "https://raw.githubusercontent.com/666OS/rules/geo/site/twitter.txt": {
+      "sha256": "7bc17d19d2fa089b36993e56275eb0eb7355963f3e90a711364086442fd369c0"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/ai.list": {
+      "sha256": "4f540015bed84eb59bc64d023d23c916cda7281df9a9de1c2f0626488698ae6c"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/appletv.list": {
+      "sha256": "d2bc7938d66987903cf77126ba02ff3b3ecdf78b368612cf81749c1efa1ef4a0"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/bilibili.list": {
+      "sha256": "703b52e5914806cc87359cdb6fa9a2d1b4c7d96173b794cdd907a986403107f3"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/disney.list": {
+      "sha256": "067d10e3bd24e2a935c2293a0023cf5635a2c284e9d3e37b39b47f728fff6127"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/games.list": {
+      "sha256": "5bb456b83a703591c8f4d87769cfa26dcbc4e3d8a20e4e1fabd43c2c4410efa4"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/max.list": {
+      "sha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/media.list": {
+      "sha256": "c84122a969d194ab44ef75fabb4d9c6c47c266e24d70044dafb13131f30a200d"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/netflix.list": {
+      "sha256": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/networktest.list": {
+      "sha256": "1146d7c1a26fb546dfbf4a00a632fee2c60485c7850b512bc9040e4fbd155d2c"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/primevideo.list": {
+      "sha256": "4a0d0c32f2d0d136b8a1a3d619c4e81618ba254f294e55b8d13f544c5f11e4e6"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/proxy.list": {
+      "sha256": "7c8e5033217c0e57baf484f9d942a48b2280117754582bea393b3a881d519b20"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/spotify.list": {
+      "sha256": "b1b483f4c5ea3c109f55401956d8e486392e422a51d356b08557a81f2b24192a"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/tiktok.list": {
+      "sha256": "789bfd33cc4cdd347194792628248940a2ddd7a439ef03e86999880614bc59df"
+    },
+    "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/youtube.list": {
+      "sha256": "c45fbb8cbac446507245c4af8e91a29463bb944d30d231b0d14bb9431bcc19ca"
+    },
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-intelligence.list": {
+      "sha256": "3f01d5c8bff62b69e0ea0cae5b96c98bf004bf0a27afe0772a612f5644a61592"
+    },
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bahamut.list": {
+      "sha256": "04adcb8fb6a0959770219241cd7f471ed9037bb9c8a1156828375d2bb1b46321"
+    },
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games@cn.list": {
+      "sha256": "e85f8fcc6712528d376a3bfec298e8f6a65a05cf467ac1502e3096c6be17ed3b"
+    },
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-%21cn.list": {
+      "sha256": "d31577ad14f338e7439f211676991a0cf76ef2839698d544dce9fb9c4cbc65f5"
+    },
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cursor.list": {
+      "sha256": "1fa1a8434c9c232b2790274feb664673744bc58ced2c9d9804e27a729baa2139"
+    },
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github-copilot.list": {
+      "sha256": "434901dc2700b284d94cc16fa0217d4160f657aaaa9f0f98b4b3029547818fb9"
+    },
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft@cn.list": {
+      "sha256": "800c299724c57d244cf6148e31b85037e742d65a4dd4a4377594b55d777461e3"
+    },
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list": {
+      "sha256": "ceff7120641d50e10bb1dafa2578459db50a7511d28df1176322a9730c1ccda2"
+    },
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/perplexity.list": {
+      "sha256": "f07ed9821d704b8a42efcf9f7965e1a1418a9c5a12f35dcbdfbe3d4925d69201"
+    },
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam@cn.list": {
+      "sha256": "e6b5348e481a87eba0a3a9e4131f3247d92a365cb980d45863399b216c3fde58"
+    },
+    "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xai.list": {
+      "sha256": "a2f0b854f780d17cbfde418f39e49e9770203aaa65bb3ee49691a4e98407c444"
+    },
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/anthropic": {
+      "sha256": "59ad6a25a6d9759995777fe98f2cf30675199fad00546a0ffe027b95ec0776f0"
+    },
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/discord": {
+      "sha256": "6e57668fe3c87895036e1b35ce7110ea1872c41850e1e92258dc20517e3d6dc5"
+    },
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind": {
+      "sha256": "fa60e3f80e1487e38c04c92973102ff481c961e620b9bb11fb8585451f5ff2db"
+    }
+  },
+  "legacy_manifest_sha256": "8643e81613201fdb53dc9b141febe4d4aee8e04462717fbf58b6304eb8dc4e2b"
+}
