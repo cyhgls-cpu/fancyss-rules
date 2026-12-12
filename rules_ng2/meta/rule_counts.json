@@ -2,8 +2,8 @@
   "source": "fancyss-rules-python",
   "dat": {
     "geosite.dat": {
-      "md5": "28105cdc3dcec80243ba195fc5be45d2",
-      "size": 2820642
+      "md5": "0cfa2f844d7279f6af3a9a35760c4ee6",
+      "size": 2820296
     },
     "geoip.dat": {
       "md5": "c0f3c747ccbf77bc4bf1c81c2b3bac7d",
@@ -12,7 +12,7 @@
   },
   "site": {
     "ai": {
-      "total": 234
+      "total": 241
     },
     "apple": {
       "total": 1671
@@ -54,7 +54,7 @@
       "total": 891
     },
     "gemini": {
-      "total": 50
+      "total": 57
     },
     "github": {
       "total": 66
@@ -120,10 +120,10 @@
       "total": 177
     },
     "cn": {
-      "total": 107959
+      "total": 107908
     },
     "gfw": {
-      "total": 7594
+      "total": 7596
     },
     "apple-cn": {
       "total": 165
@@ -185,9 +185,9 @@
         "ai"
       ],
       "ip_assets": [],
-      "site_count": 234,
+      "site_count": 241,
       "ip_count": 0,
-      "total": 234
+      "total": 241
     },
     "openai": {
       "site_assets": [
@@ -212,9 +212,9 @@
         "gemini"
       ],
       "ip_assets": [],
-      "site_count": 50,
+      "site_count": 57,
       "ip_count": 0,
-      "total": 50
+      "total": 57
     },
     "telegram": {
       "site_assets": [
@@ -522,9 +522,9 @@
         "cn",
         "private"
       ],
-      "site_count": 107959,
+      "site_count": 107908,
       "ip_count": 7706,
-      "total": 115665
+      "total": 115614
     },
     "proxy": {
       "site_assets": [
@@ -540,11 +540,11 @@
         "gfw"
       ],
       "ip_assets": [],
-      "site_count": 7594,
+      "site_count": 7596,
       "ip_count": 0,
-      "total": 7594
+      "total": 7596
     }
   },
-  "generated_at": 1796976231,
-  "date": "2026-12-11"
+  "generated_at": 1797063107,
+  "date": "2026-12-12"
 }
