@@ -1,7 +1,7 @@
 {
   "remote_sources": {
     "https://raw.githubusercontent.com/666OS/rules/geo/ip/cloudflare.txt": {
-      "sha256": "34394f88fa1ce8ffffbc486508d72fa6f220b1bdc3dcd9e8f83d6f4b01eb3a29"
+      "sha256": "545af6c6655e492468caedf39e4b7b5c41e922f46511e7a44b935a7e3bf95695"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/ip/netflix.txt": {
       "sha256": "21b6ddeeac461f72bd0097e203d82916b38da6b53dce0cc768d7e4386a8baad0"
@@ -16,19 +16,19 @@
       "sha256": "13a7b4a699cc3f054eab729038298fefd832c2659cadba58aba16d48e6e4b184"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/apple.txt": {
-      "sha256": "3d310be730ec0effe18f756f0d7c85a7897b3e70cf86f90b269e95de7661376f"
+      "sha256": "a72e43ad884a26bc487d41ef607e9da4441dba2f98c09eba33d73da6dbbf5c3d"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/bybit.txt": {
-      "sha256": "8a5a2c4254d32c41c6abb4086f4b387d6eab75ee5403955a76de0091142e8a84"
+      "sha256": "1126b6d905b0287dfd73d00cfcf4eb61a86f5703f2d52dd9b1ca7fe309eec0c7"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/category-cryptocurrency.txt": {
-      "sha256": "fa12c79cb7134765ed4e89431755a02c6f09f8ac5b6592b3a909bc5372df33a5"
+      "sha256": "242d78f83d0d100ff7beceb9b53d42dc64a69406f2f5915fd6da074730440901"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/category-public-tracker.txt": {
       "sha256": "38c721f26c11dbcbaa536908de97711d0c5e830c4f3dfa00ffceb903ca0d7e68"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/category-social-media-%21cn.txt": {
-      "sha256": "e79de1ee8ccfbacdad9cddd6d685fa0d28045ccffdf6691c7ffed89592897799"
+      "sha256": "16e1bf36680451b8237d51d03e43749c93d1c2d8271b607bafa34776132db88d"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/cloudflare.txt": {
       "sha256": "f0b3b2c6dcbcd3f6e52fb8c3fc955dfe189cada562567f019b1e1d5d35b76aba"
@@ -40,10 +40,10 @@
       "sha256": "df4830f1c82e3e5bfef499d48a9540e948bdb83235f1c3fd311780691bfd7fc0"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/google.txt": {
-      "sha256": "b3218bc2b50195d1ec138548ba2b25c7026ad4046fbe4448ae7cfe2186d12ac4"
+      "sha256": "53d66a958185440b57144d80bdd51e79b7588a8d5ab6ead52f011e33902211ef"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/microsoft.txt": {
-      "sha256": "021ceb847f5f0c45891c948fcd9a6cc25dcdb83bcc851273bedef88d005c1949"
+      "sha256": "4876b239c383b00be78459107ed232604be94a82a553b252b6c27369aea86022"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/openai.txt": {
       "sha256": "1f944033cac7bd5893c272d31adad0fe2c4c79aeabe977b825c266a83bb94535"
@@ -58,7 +58,7 @@
       "sha256": "7bc17d19d2fa089b36993e56275eb0eb7355963f3e90a711364086442fd369c0"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/ai.list": {
-      "sha256": "c2b6d470978a7eb30d263ea1042e8de313d95a4ffd45c28b889bc273c6982972"
+      "sha256": "d3d8e499a8c493189aafb08ce5ea328433835a8ab07a058094e899f8d942da06"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/appletv.list": {
       "sha256": "d2bc7938d66987903cf77126ba02ff3b3ecdf78b368612cf81749c1efa1ef4a0"
@@ -88,7 +88,7 @@
       "sha256": "4a0d0c32f2d0d136b8a1a3d619c4e81618ba254f294e55b8d13f544c5f11e4e6"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/proxy.list": {
-      "sha256": "752a5bb279bf629ad8bf6143b27f1c7f4ec635acd07a06bd2a39a933ed09747b"
+      "sha256": "f5a785440bec0cdd1171baf92664dd111042a4d58041900d5d6efac0af2f1864"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/spotify.list": {
       "sha256": "b1b483f4c5ea3c109f55401956d8e486392e422a51d356b08557a81f2b24192a"
@@ -106,10 +106,10 @@
       "sha256": "04adcb8fb6a0959770219241cd7f471ed9037bb9c8a1156828375d2bb1b46321"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games@cn.list": {
-      "sha256": "dab09a31d7ea7fb4ff4e28f7da1e5fd2115f1050c33a530d847dc18b2dc0df66"
+      "sha256": "04df4f65731572dbb800c794ce78539029a079fc860cbcf760389831438b485f"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-%21cn.list": {
-      "sha256": "cc5324e6817a16dbe84c89153cd2cdd699feda661833b2510127947b9b4c6ef1"
+      "sha256": "cc5dd69efa2ca3e7273d39f719d69bead689751203ac949d3ed0f37fa4736387"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cursor.list": {
       "sha256": "1fa1a8434c9c232b2790274feb664673744bc58ced2c9d9804e27a729baa2139"
@@ -142,5 +142,5 @@
       "sha256": "4c52d6f9620d3deb9504434a03bb7ef75ecd50af073872abc948b648b5ac8d4e"
     }
   },
-  "legacy_manifest_canonical_sha256": "0df45bb95104085b477727be099d8d3810fcf06b6518b3192e55305dafb36a56"
+  "legacy_manifest_canonical_sha256": "fd2ae48f3ddb174d39885143892dd4af3e67221d846568e683b6f304386be5a4"
 }
