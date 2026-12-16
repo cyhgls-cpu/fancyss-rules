@@ -92,6 +92,13 @@ class RulesTest(unittest.TestCase):
         ips={c.country_code.lower():c for c in ip.entry}
         self.assertEqual(set(sites),set(counts["site"]))
         self.assertEqual(set(ips),set(counts["ip"]))
+        pubg = counts["preset"]["pubg"]
+        self.assertEqual(pubg["site_assets"], ["pubg"])
+        self.assertEqual(pubg["ip_assets"], [])
+        self.assertEqual(pubg["total"], len(sites["pubg"].domain))
+        self.assertEqual(b.site_rules((ROOT/"config/site/pubg.txt").read_bytes()),
+                         b.site_rules((root/"site/pubg.txt").read_bytes()))
+        self.assertIn((3, "pubg1.battleye.com"), [(d.type, d.value) for d in sites["pubg"].domain])
         for code,c in sites.items():
             self.assertEqual(len(c.domain),counts["site"][code]["total"])
             expected=b.site_rules((root/"site"/(code+".txt")).read_bytes())

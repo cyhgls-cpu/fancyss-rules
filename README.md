@@ -44,6 +44,7 @@ URL_MAIN="https://raw.githubusercontent.com/cyhgls-cpu/fancyss-rules/main/rules_
 | Telegram、Twitter、GitHub、Google、Apple、Microsoft、社交媒体等域名 | 666OS `geo/site/` |
 | Netflix、Telegram、Twitter、Cloudflare、private IP | 666OS `geo/ip/` |
 | Discord 域名 | v2fly `data/discord` |
+| PUBG 海外服 | `config/site/pubg.txt` 由仓库手工维护。初始清单取自 fancyss 3.6.8 hnd full 的 PUBG 分类，含 14 条域名后缀和 1 条精确匹配。每日构建重新编译，域名变更需更新此文件。 |
 | Discord IP | `config/ip/discord.txt` 本地维护；没有伪装成实时下载源。初始种子来源记录在 assets.json |
 
 这些都是社区维护的匹配列表，不是各服务商发布的权威域名/IP 声明。转换保留 `domain`（后缀）、`full`（精确）、`keyword` 的区别；与 fancyss 的源清洗策略一致，远端正则不纳入本构建。DLC 的属性标签移除；未解析的 include 会报错，避免静默漏规则。

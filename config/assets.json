@@ -253,6 +253,17 @@
       ]
     },
     {
+      "id": "pubg",
+      "mode": "manual",
+      "notes": "PUBG overseas domains from user-supplied fancyss hnd full 3.6.8 manual category. Excludes shared CN Tencent SDK domains.",
+      "sources": [
+        {
+          "type": "local_manual",
+          "path": "config/site/pubg.txt"
+        }
+      ]
+    },
+    {
       "id": "networktest",
       "mode": "generated",
       "sources": [
