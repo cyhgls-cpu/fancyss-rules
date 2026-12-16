@@ -2,8 +2,8 @@
   "source": "fancyss-rules-python",
   "dat": {
     "geosite.dat": {
-      "md5": "ab185537cd88708f15af50a9d958b087",
-      "size": 2819065
+      "md5": "e7bd6740e87c1b4a6c91b0449b8dc8a7",
+      "size": 2820595
     },
     "geoip.dat": {
       "md5": "cba67b2b421e5418a4978e3c9cf754a4",
@@ -123,7 +123,7 @@
       "total": 178
     },
     "cn": {
-      "total": 107788
+      "total": 107877
     },
     "gfw": {
       "total": 7596
@@ -534,9 +534,9 @@
         "cn",
         "private"
       ],
-      "site_count": 107788,
+      "site_count": 107877,
       "ip_count": 7704,
-      "total": 115492
+      "total": 115581
     },
     "proxy": {
       "site_assets": [
@@ -557,6 +557,6 @@
       "total": 7596
     }
   },
-  "generated_at": 1797406418,
-  "date": "2026-12-16"
+  "generated_at": 1797462095,
+  "date": "2026-12-17"
 }
