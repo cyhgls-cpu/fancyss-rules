@@ -1880,6 +1880,7 @@ domain:effers.com
 domain:efksoft.com
 domain:efreenews.com
 domain:efukt.com
+domain:ehgt.org
 domain:eic-av.com
 domain:eireinikotaerukai.com
 domain:eisbb.com
@@ -3512,6 +3513,7 @@ domain:itgonglun.com
 domain:ithome.com.tw
 domain:itiger.com
 domain:itigerup.com
+domain:itsacg.com
 domain:itsaol.com
 domain:itshidden.com
 domain:itsky.it
@@ -4553,6 +4555,7 @@ domain:nftstorage.link
 domain:ng.mil
 domain:nga.mil
 domain:ngensis.com
+domain:nhentai.com
 domain:nhentai.net
 domain:nhk-ondemand.jp
 domain:nhncorp.jp
