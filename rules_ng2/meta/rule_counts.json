@@ -2,17 +2,17 @@
   "source": "fancyss-rules-python",
   "dat": {
     "geosite.dat": {
-      "md5": "293f51625c54b909acac792b260aebf4",
-      "size": 2814440
+      "md5": "abb52d7cd9469ba5ee24a45bee1d1fa6",
+      "size": 2813203
     },
     "geoip.dat": {
-      "md5": "0bc186fd1b7a55790a06596bb0ae8b01",
-      "size": 114276
+      "md5": "6fd80f08aa760d3e184603f33de0c984",
+      "size": 114266
     }
   },
   "site": {
     "ai": {
-      "total": 246
+      "total": 254
     },
     "apple": {
       "total": 1668
@@ -93,7 +93,7 @@
       "total": 132
     },
     "proxy": {
-      "total": 25902
+      "total": 25915
     },
     "pubg": {
       "total": 15
@@ -123,7 +123,7 @@
       "total": 178
     },
     "cn": {
-      "total": 107811
+      "total": 107721
     },
     "gfw": {
       "total": 7600
@@ -176,10 +176,10 @@
       "ipv6": 3
     },
     "cn": {
-      "total": 7673,
-      "ipv4": 5657,
+      "total": 7672,
+      "ipv4": 5656,
       "ipv6": 2016,
-      "ipv4_ips": 346122240
+      "ipv4_ips": 346121984
     }
   },
   "preset": {
@@ -188,9 +188,9 @@
         "ai"
       ],
       "ip_assets": [],
-      "site_count": 246,
+      "site_count": 254,
       "ip_count": 0,
-      "total": 246
+      "total": 254
     },
     "openai": {
       "site_assets": [
@@ -534,18 +534,18 @@
         "cn",
         "private"
       ],
-      "site_count": 107811,
-      "ip_count": 7701,
-      "total": 115512
+      "site_count": 107721,
+      "ip_count": 7700,
+      "total": 115421
     },
     "proxy": {
       "site_assets": [
         "proxy"
       ],
       "ip_assets": [],
-      "site_count": 25902,
+      "site_count": 25915,
       "ip_count": 0,
-      "total": 25902
+      "total": 25915
     },
     "gfw": {
       "site_assets": [
@@ -557,6 +557,6 @@
       "total": 7600
     }
   },
-  "generated_at": 1797709730,
-  "date": "2026-12-20"
+  "generated_at": 1797796829,
+  "date": "2026-12-21"
 }
