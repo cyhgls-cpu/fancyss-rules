@@ -2,17 +2,17 @@
   "source": "fancyss-rules-python",
   "dat": {
     "geosite.dat": {
-      "md5": "abb52d7cd9469ba5ee24a45bee1d1fa6",
-      "size": 2813203
+      "md5": "f25f22d749645f918a7a94713b3fe27d",
+      "size": 2813896
     },
     "geoip.dat": {
-      "md5": "6fd80f08aa760d3e184603f33de0c984",
-      "size": 114266
+      "md5": "0bc186fd1b7a55790a06596bb0ae8b01",
+      "size": 114276
     }
   },
   "site": {
     "ai": {
-      "total": 254
+      "total": 255
     },
     "apple": {
       "total": 1668
@@ -51,7 +51,7 @@
       "total": 37
     },
     "games": {
-      "total": 891
+      "total": 913
     },
     "gemini": {
       "total": 58
@@ -93,7 +93,7 @@
       "total": 132
     },
     "proxy": {
-      "total": 25915
+      "total": 25924
     },
     "pubg": {
       "total": 15
@@ -176,10 +176,10 @@
       "ipv6": 3
     },
     "cn": {
-      "total": 7672,
-      "ipv4": 5656,
+      "total": 7673,
+      "ipv4": 5657,
       "ipv6": 2016,
-      "ipv4_ips": 346121984
+      "ipv4_ips": 346122240
     }
   },
   "preset": {
@@ -188,9 +188,9 @@
         "ai"
       ],
       "ip_assets": [],
-      "site_count": 254,
+      "site_count": 255,
       "ip_count": 0,
-      "total": 254
+      "total": 255
     },
     "openai": {
       "site_assets": [
@@ -385,9 +385,9 @@
         "games"
       ],
       "ip_assets": [],
-      "site_count": 891,
+      "site_count": 913,
       "ip_count": 0,
-      "total": 891
+      "total": 913
     },
     "pubg": {
       "site_assets": [
@@ -535,17 +535,17 @@
         "private"
       ],
       "site_count": 107721,
-      "ip_count": 7700,
-      "total": 115421
+      "ip_count": 7701,
+      "total": 115422
     },
     "proxy": {
       "site_assets": [
         "proxy"
       ],
       "ip_assets": [],
-      "site_count": 25915,
+      "site_count": 25924,
       "ip_count": 0,
-      "total": 25915
+      "total": 25924
     },
     "gfw": {
       "site_assets": [
@@ -557,6 +557,6 @@
       "total": 7600
     }
   },
-  "generated_at": 1797796829,
-  "date": "2026-12-21"
+  "generated_at": 1797893980,
+  "date": "2026-12-22"
 }
