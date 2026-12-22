@@ -76,7 +76,7 @@
       "sha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/media.list": {
-      "sha256": "ec32c1488914753af17a6bc716e78d56e4a362ac9974677dad1a007e65e1d309"
+      "sha256": "89f003406a0266f02955fdc14917ce60b64ce672b9172738c3de366a2f579d04"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/netflix.list": {
       "sha256": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd"
@@ -88,7 +88,7 @@
       "sha256": "4a0d0c32f2d0d136b8a1a3d619c4e81618ba254f294e55b8d13f544c5f11e4e6"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/proxy.list": {
-      "sha256": "5cfa1783f101e16db99cdb7885a6ba52687185f2b2f155f86f0fa576eb4264b2"
+      "sha256": "10e7f0c45a6ab4455597ddd8c7c6a12433886bb26186432b66d40e9ba100dc1f"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/spotify.list": {
       "sha256": "b1b483f4c5ea3c109f55401956d8e486392e422a51d356b08557a81f2b24192a"
@@ -106,10 +106,10 @@
       "sha256": "04adcb8fb6a0959770219241cd7f471ed9037bb9c8a1156828375d2bb1b46321"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games@cn.list": {
-      "sha256": "5dc18cce5019109311611b6bd7b1f65e6f46764c08873defd5ebe2c693d0804f"
+      "sha256": "e87384445ddbace0192e5727aff95e3f2720ec9bada284c2703b27b3c13668c9"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-%21cn.list": {
-      "sha256": "3efa026047512abd457de2c8fa9a20472b282e5fdfa11996460672a418884f9a"
+      "sha256": "c4e6b1647048ddb6a61fc89d79477bf7dde14593db043ac53032055dd33847c5"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cursor.list": {
       "sha256": "1fa1a8434c9c232b2790274feb664673744bc58ced2c9d9804e27a729baa2139"
@@ -118,7 +118,7 @@
       "sha256": "434901dc2700b284d94cc16fa0217d4160f657aaaa9f0f98b4b3029547818fb9"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft@cn.list": {
-      "sha256": "1c692c6ec5186fe182a8d54e6ee82a3ca77fdeec913ce7a98afc66599267815c"
+      "sha256": "f787c4d6fb52dd2f4344e7b296e381ce50dbc8669018ea80659bb5ce18846ef1"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list": {
       "sha256": "ceff7120641d50e10bb1dafa2578459db50a7511d28df1176322a9730c1ccda2"
@@ -142,5 +142,5 @@
       "sha256": "2d667663854873309c53c8ae6074994489e32df51661645c39563de4f7643ef0"
     }
   },
-  "legacy_manifest_canonical_sha256": "3014491efee799782b0d22a51c4c58b4542b0368d0beec6c93a2aaf25cb1c495"
+  "legacy_manifest_canonical_sha256": "dd78e17d43260dfc330a257a4e887888bb07b10a4bad898823ccec5b6ab867e4"
 }
