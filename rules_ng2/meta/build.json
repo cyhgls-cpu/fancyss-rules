@@ -106,10 +106,10 @@
       "sha256": "04adcb8fb6a0959770219241cd7f471ed9037bb9c8a1156828375d2bb1b46321"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games@cn.list": {
-      "sha256": "e87384445ddbace0192e5727aff95e3f2720ec9bada284c2703b27b3c13668c9"
+      "sha256": "35baeace593114c091823174441ac7864ef603a9cb2042758fd8111bdeaab416"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-%21cn.list": {
-      "sha256": "c4e6b1647048ddb6a61fc89d79477bf7dde14593db043ac53032055dd33847c5"
+      "sha256": "0aff0db098e177b7864af930a5ec6dc84f5467ae7abfab71a7da5b66a4120776"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cursor.list": {
       "sha256": "1fa1a8434c9c232b2790274feb664673744bc58ced2c9d9804e27a729baa2139"
@@ -118,7 +118,7 @@
       "sha256": "434901dc2700b284d94cc16fa0217d4160f657aaaa9f0f98b4b3029547818fb9"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft@cn.list": {
-      "sha256": "f787c4d6fb52dd2f4344e7b296e381ce50dbc8669018ea80659bb5ce18846ef1"
+      "sha256": "52949ee1a51cc64c6b4b20321850f9b34bbe6131aaee45b1cae2e1d605feb50f"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list": {
       "sha256": "ceff7120641d50e10bb1dafa2578459db50a7511d28df1176322a9730c1ccda2"
@@ -142,5 +142,5 @@
       "sha256": "2d667663854873309c53c8ae6074994489e32df51661645c39563de4f7643ef0"
     }
   },
-  "legacy_manifest_canonical_sha256": "dd78e17d43260dfc330a257a4e887888bb07b10a4bad898823ccec5b6ab867e4"
+  "legacy_manifest_canonical_sha256": "1163c5c36ca4fff5289b048f684798dcfb5d49468de16f00f636e26b8402be90"
 }
