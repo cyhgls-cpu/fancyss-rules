@@ -2,12 +2,12 @@
   "source": "fancyss-rules-python",
   "dat": {
     "geosite.dat": {
-      "md5": "2d905b46d273b989a73eb8cdfe6ae4fa",
-      "size": 2812186
+      "md5": "994de75a0ab6af022c8b532581da1717",
+      "size": 2812200
     },
     "geoip.dat": {
-      "md5": "f16ef80a14bc4bbcd921862306980d27",
-      "size": 114356
+      "md5": "b0e021a6d6a6b027e0fa9ef47adf9c8f",
+      "size": 114386
     }
   },
   "site": {
@@ -126,7 +126,7 @@
       "total": 107611
     },
     "gfw": {
-      "total": 7600
+      "total": 7601
     },
     "apple-cn": {
       "total": 165
@@ -176,10 +176,10 @@
       "ipv6": 3
     },
     "cn": {
-      "total": 7681,
-      "ipv4": 5665,
+      "total": 7684,
+      "ipv4": 5668,
       "ipv6": 2016,
-      "ipv4_ips": 346125056
+      "ipv4_ips": 346132992
     }
   },
   "preset": {
@@ -535,8 +535,8 @@
         "private"
       ],
       "site_count": 107611,
-      "ip_count": 7709,
-      "total": 115320
+      "ip_count": 7712,
+      "total": 115323
     },
     "proxy": {
       "site_assets": [
@@ -552,11 +552,11 @@
         "gfw"
       ],
       "ip_assets": [],
-      "site_count": 7600,
+      "site_count": 7601,
       "ip_count": 0,
-      "total": 7600
+      "total": 7601
     }
   },
-  "generated_at": 1798146974,
-  "date": "2026-12-25"
+  "generated_at": 1798233475,
+  "date": "2026-12-26"
 }
