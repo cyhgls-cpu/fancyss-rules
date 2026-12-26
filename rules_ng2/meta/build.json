@@ -1,7 +1,7 @@
 {
   "remote_sources": {
     "https://raw.githubusercontent.com/666OS/rules/geo/ip/cloudflare.txt": {
-      "sha256": "207ea1c4a6d9c60117b4a58452421f5fd470b52cec7bf4ee18347e7e9740f5a9"
+      "sha256": "c1b4e4781610370cb1b9d5eb3cb32bb8a20ed904544d967e3e54348563bbe082"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/ip/netflix.txt": {
       "sha256": "21b6ddeeac461f72bd0097e203d82916b38da6b53dce0cc768d7e4386a8baad0"
@@ -22,10 +22,10 @@
       "sha256": "10e06ad0b17def62f259ddf08ef76af68699b435bb6730c23e17807dd2204557"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/category-cryptocurrency.txt": {
-      "sha256": "2d16238a220c25c56cb0a5567faca82f0a05c229277728297f64a40c587cc49f"
+      "sha256": "ca1f391c7ca8c15306bf73b7d9a44e2696b5e03b5df091d655c6c2eba9f5b347"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/category-public-tracker.txt": {
-      "sha256": "c30aac9335ea3cc55135a63f5901df8bfa16c4a762be9cd43414c007c906c181"
+      "sha256": "47ea6b42b482b9d0465af066f5c8e8559c0143106ef8c3e9d0ae275fce74f7a5"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/category-social-media-%21cn.txt": {
       "sha256": "8c58eca29544b650ccb563c72b93e16e3e0c3910e7717566f05d9283b63e9f21"
@@ -40,7 +40,7 @@
       "sha256": "c054d358e0ae0d07f18a48e6da19c6ac1d5d193a20e7520d54226509ab662c9a"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/google.txt": {
-      "sha256": "8bac9b4a7f9bc3e25f61d2507ddabf9e7f97c7bfbf46b811d525e5d3b24e6f20"
+      "sha256": "eac66b4ef2fb0fa5fdfe204477114ba9fe274f9ebcf7c64bb70a9238b7a8e9de"
     },
     "https://raw.githubusercontent.com/666OS/rules/geo/site/microsoft.txt": {
       "sha256": "0c8778eff6cea2a7997bba0d27bcf327aaeecfb745644ec5a5d55746ff2f006f"
@@ -88,7 +88,7 @@
       "sha256": "4a0d0c32f2d0d136b8a1a3d619c4e81618ba254f294e55b8d13f544c5f11e4e6"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/proxy.list": {
-      "sha256": "b04eade5a2ec39e585dc89a92c0e5029f18c24cbd8814c91e81ac9ab0431cf30"
+      "sha256": "38471fd5e23dc55c2dedd10cb7407285b52fd82b1a95c0964007b628474238cf"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/spotify.list": {
       "sha256": "b1b483f4c5ea3c109f55401956d8e486392e422a51d356b08557a81f2b24192a"
@@ -142,5 +142,5 @@
       "sha256": "ba0590c877c0fbb518ee7e483a1276db376825640b163d81372f349733f5c915"
     }
   },
-  "legacy_manifest_canonical_sha256": "fa9b5afd5ffb903213646301717adbfafb12aead20fcf1edd5664a7afeae8ede"
+  "legacy_manifest_canonical_sha256": "57a7014ed863946af71c44500aff2ece80455d78acf216e5f1395b4e7ff42642"
 }
