@@ -139,8 +139,8 @@
       "sha256": "6e57668fe3c87895036e1b35ce7110ea1872c41850e1e92258dc20517e3d6dc5"
     },
     "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind": {
-      "sha256": "ba0590c877c0fbb518ee7e483a1276db376825640b163d81372f349733f5c915"
+      "sha256": "be373521a0b6f59a61a031e6b1e5575059c30b909507a3744840b29232f22f0f"
     }
   },
-  "legacy_manifest_canonical_sha256": "05cb7cac2b8b8c33489bd7e411438ce977793e15c22c3b835b249955ac482720"
+  "legacy_manifest_canonical_sha256": "769232d2a45ceac181e6dcc793d839e0704f6e707b39592f5624f45628e3219c"
 }

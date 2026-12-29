@@ -2,8 +2,8 @@
   "source": "fancyss-rules-python",
   "dat": {
     "geosite.dat": {
-      "md5": "157a7c74cec475e53161242ebc1ab42c",
-      "size": 2813945
+      "md5": "1f035e641c8d6a8208c4f51cdb95f76a",
+      "size": 2814045
     },
     "geoip.dat": {
       "md5": "75cdfce34de8f35fc52ff9487596ee33",
@@ -12,7 +12,7 @@
   },
   "site": {
     "ai": {
-      "total": 258
+      "total": 260
     },
     "apple": {
       "total": 1668
@@ -54,7 +54,7 @@
       "total": 913
     },
     "gemini": {
-      "total": 61
+      "total": 63
     },
     "github": {
       "total": 64
@@ -188,9 +188,9 @@
         "ai"
       ],
       "ip_assets": [],
-      "site_count": 258,
+      "site_count": 260,
       "ip_count": 0,
-      "total": 258
+      "total": 260
     },
     "openai": {
       "site_assets": [
@@ -215,9 +215,9 @@
         "gemini"
       ],
       "ip_assets": [],
-      "site_count": 61,
+      "site_count": 63,
       "ip_count": 0,
-      "total": 61
+      "total": 63
     },
     "telegram": {
       "site_assets": [
@@ -557,6 +557,6 @@
       "total": 7640
     }
   },
-  "generated_at": 1798403905,
-  "date": "2026-12-28"
+  "generated_at": 1798504669,
+  "date": "2026-12-29"
 }
