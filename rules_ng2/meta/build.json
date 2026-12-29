@@ -58,7 +58,7 @@
       "sha256": "19b75e8e4e1ab03d4cfb3acf69fcb7c4def7a2eb915cfd16e1acd69ee5dbb91e"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/ai.list": {
-      "sha256": "5d1a0660b5c4ebe3cc4e5f9ef9900330e3190ebaaaf6bc9c7071186ce478e541"
+      "sha256": "5ee35e9c0a0c75b443ad0cd136b43bdc0293fbdcbb1bd2dab617ef2f5221ffbd"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/appletv.list": {
       "sha256": "d2bc7938d66987903cf77126ba02ff3b3ecdf78b368612cf81749c1efa1ef4a0"
@@ -76,7 +76,7 @@
       "sha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/media.list": {
-      "sha256": "bcc29ae7800f039bf0bdaddd14836a9c7e2b8e636e28ffab171377760b936e8f"
+      "sha256": "5f93443ed5f9945dcda265abfbae5bb0002bd5efabe4a58dbbc0734260f4586b"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/netflix.list": {
       "sha256": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd"
@@ -88,7 +88,7 @@
       "sha256": "4a0d0c32f2d0d136b8a1a3d619c4e81618ba254f294e55b8d13f544c5f11e4e6"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/proxy.list": {
-      "sha256": "606af47f146e3666145043b61fb5cb5ce3886d21eb70c45a58aa197944cec97f"
+      "sha256": "ebd31d7218d3257df79df7c3ad2cb57de1dbba93dfb72313f4abf34b6cd730e7"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/spotify.list": {
       "sha256": "b1b483f4c5ea3c109f55401956d8e486392e422a51d356b08557a81f2b24192a"
@@ -97,7 +97,7 @@
       "sha256": "789bfd33cc4cdd347194792628248940a2ddd7a439ef03e86999880614bc59df"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/youtube.list": {
-      "sha256": "de8cc95679e3ea3f45db7d2213544184f0b58c9192aa33468ea0fa652bf3a985"
+      "sha256": "f2490682631f3eb3ae31e1b3552254b2bd37093b3aba719d961bf6821261a960"
     },
     "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-intelligence.list": {
       "sha256": "3f01d5c8bff62b69e0ea0cae5b96c98bf004bf0a27afe0772a612f5644a61592"
@@ -139,8 +139,8 @@
       "sha256": "6e57668fe3c87895036e1b35ce7110ea1872c41850e1e92258dc20517e3d6dc5"
     },
     "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind": {
-      "sha256": "be373521a0b6f59a61a031e6b1e5575059c30b909507a3744840b29232f22f0f"
+      "sha256": "3a5d2835d10df17935f832c4691ef60a595237ce06d1508ae8755b265be79b8b"
     }
   },
-  "legacy_manifest_canonical_sha256": "769232d2a45ceac181e6dcc793d839e0704f6e707b39592f5624f45628e3219c"
+  "legacy_manifest_canonical_sha256": "b292b12153087a59abdb0b8b10dab1c6ea5cc7599d5faac21d9a6ef858334153"
 }
