@@ -58,7 +58,7 @@
       "sha256": "19b75e8e4e1ab03d4cfb3acf69fcb7c4def7a2eb915cfd16e1acd69ee5dbb91e"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/ai.list": {
-      "sha256": "5ee35e9c0a0c75b443ad0cd136b43bdc0293fbdcbb1bd2dab617ef2f5221ffbd"
+      "sha256": "1b0fe78f2d1105e57f20fb79edaa5576a4c1e98bc5fbc068335c3d138b54e8c1"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/appletv.list": {
       "sha256": "d2bc7938d66987903cf77126ba02ff3b3ecdf78b368612cf81749c1efa1ef4a0"
@@ -70,13 +70,13 @@
       "sha256": "067d10e3bd24e2a935c2293a0023cf5635a2c284e9d3e37b39b47f728fff6127"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/games.list": {
-      "sha256": "b35e52f30fc8a6b690eec3a69a9177af44e0b038ea2fff266fdcd0a7901718a7"
+      "sha256": "8f4830e0d5b9b81fe624e8f94f7d49652aa774bc7da14a65de0b7d735c774641"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/max.list": {
-      "sha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323"
+      "sha256": "74e78779bff7eb9fabe714ccdde999a5e30a0c8ce7609fc6432fe1e72c3309b4"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/media.list": {
-      "sha256": "5f93443ed5f9945dcda265abfbae5bb0002bd5efabe4a58dbbc0734260f4586b"
+      "sha256": "4479046c626f50ced465e427d0daca06dde8ed2da4f3769b5bfc1932bca4d8a0"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/netflix.list": {
       "sha256": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd"
@@ -88,7 +88,7 @@
       "sha256": "4a0d0c32f2d0d136b8a1a3d619c4e81618ba254f294e55b8d13f544c5f11e4e6"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/proxy.list": {
-      "sha256": "ebd31d7218d3257df79df7c3ad2cb57de1dbba93dfb72313f4abf34b6cd730e7"
+      "sha256": "a96cf909cc038e6b6e330f355c9486c7a1d069ddd953732228746def1d80aca5"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/spotify.list": {
       "sha256": "b1b483f4c5ea3c109f55401956d8e486392e422a51d356b08557a81f2b24192a"
@@ -142,5 +142,5 @@
       "sha256": "3a5d2835d10df17935f832c4691ef60a595237ce06d1508ae8755b265be79b8b"
     }
   },
-  "legacy_manifest_canonical_sha256": "b292b12153087a59abdb0b8b10dab1c6ea5cc7599d5faac21d9a6ef858334153"
+  "legacy_manifest_canonical_sha256": "a922f14394ba0f251125b75044b864f48fa3f601b66ae65cb9b5c8bb15a7b714"
 }
