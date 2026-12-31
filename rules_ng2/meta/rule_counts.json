@@ -2,12 +2,12 @@
   "source": "fancyss-rules-python",
   "dat": {
     "geosite.dat": {
-      "md5": "1acf91db08b6b5b24a935ce46567d90e",
-      "size": 2815292
+      "md5": "d07c2e7fd2e7934e6f5e47406f92e733",
+      "size": 2815915
     },
     "geoip.dat": {
-      "md5": "75cdfce34de8f35fc52ff9487596ee33",
-      "size": 114414
+      "md5": "d45e6770ae768894044f2d590fcc5455",
+      "size": 114404
     }
   },
   "site": {
@@ -123,7 +123,7 @@
       "total": 193
     },
     "cn": {
-      "total": 107611
+      "total": 107645
     },
     "gfw": {
       "total": 7640
@@ -176,10 +176,10 @@
       "ipv6": 3
     },
     "cn": {
-      "total": 7684,
-      "ipv4": 5668,
+      "total": 7683,
+      "ipv4": 5667,
       "ipv6": 2016,
-      "ipv4_ips": 346132992
+      "ipv4_ips": 346132736
     }
   },
   "preset": {
@@ -534,9 +534,9 @@
         "cn",
         "private"
       ],
-      "site_count": 107611,
-      "ip_count": 7712,
-      "total": 115323
+      "site_count": 107645,
+      "ip_count": 7711,
+      "total": 115356
     },
     "proxy": {
       "site_assets": [
@@ -557,6 +557,6 @@
       "total": 7640
     }
   },
-  "generated_at": 1798674237,
-  "date": "2026-12-31"
+  "generated_at": 1798753889,
+  "date": "2027-01-01"
 }
