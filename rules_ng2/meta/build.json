@@ -88,7 +88,7 @@
       "sha256": "4a0d0c32f2d0d136b8a1a3d619c4e81618ba254f294e55b8d13f544c5f11e4e6"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/proxy.list": {
-      "sha256": "a96cf909cc038e6b6e330f355c9486c7a1d069ddd953732228746def1d80aca5"
+      "sha256": "f96df52f16e173d178a4e8dd884724ffd30f0ac78b882afa26615b43bc05969b"
     },
     "https://raw.githubusercontent.com/DustinWin/domain-list-custom/domains/spotify.list": {
       "sha256": "b1b483f4c5ea3c109f55401956d8e486392e422a51d356b08557a81f2b24192a"
@@ -142,5 +142,5 @@
       "sha256": "3a5d2835d10df17935f832c4691ef60a595237ce06d1508ae8755b265be79b8b"
     }
   },
-  "legacy_manifest_canonical_sha256": "6034c18669c903864487d1e0c8f75902c23e93524ef1273251e54749e199de46"
+  "legacy_manifest_canonical_sha256": "8929ef508f797b9f4a3501bfcaa1dd5cb9860223b1ccdc7c16667e872ca4113e"
 }
